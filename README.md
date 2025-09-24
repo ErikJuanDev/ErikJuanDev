@@ -1,3 +1,5 @@
+<p><img align="center" src="https://raw.githubusercontent.com/BEPb/BEPb/refs/heads/main/src/header_.png" alt="erikjuandev" /></p>
+
 <h1 align="center">Olá, eu sou o Erik Juan</h1>
 <h3 align="center">Dev. Web brasileiro, com experiência em JS, CSS, HTML, BootStrap, React e Material UI</h3>
 
@@ -17,7 +19,7 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/erik-juan-rodrigues-nascimento-443593369/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/erik-juan-rodrigues-nascimento-443593369/" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/erik-juan-443593369/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/erik-juan-rodrigues-nascimento-443593369/" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Linguagens e Ferramentas:</h3>
