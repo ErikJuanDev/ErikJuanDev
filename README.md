@@ -1,7 +1,7 @@
-<p><img align="center" src="https://raw.githubusercontent.com/BEPb/BEPb/refs/heads/main/src/header_.png" alt="erikjuandev" /></p>
-
 <h1 align="center">Olá, eu sou o Erik Juan</h1>
 <h3 align="center">Dev. Web brasileiro, com experiência em JS, CSS, HTML, BootStrap, React e Material UI</h3>
+
+<p><img align="center" src="https://raw.githubusercontent.com/BEPb/BEPb/refs/heads/main/src/header_.png" alt="erikjuandev" /></p>
 
 - 🔭 Eu atualmente faço projetos freelancer [freelancer-leading-page](https://github.com/ErikJuanDev/freelancer-leading-page)
 
